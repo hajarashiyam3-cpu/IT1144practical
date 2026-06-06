@@ -1,0 +1,104 @@
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+
+.logo-circle {
+    width: 150px;
+    height: 150px;
+	margin:20px;
+    border-radius: 50%; 
+    border: 3px solid black;
+	overflow: hidden;  
+}
+
+.logo-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit:cover;  
+}
+
+body {
+	background-image: url("alarm.jpeg");
+	height:100vh;
+	background-position:center;
+	background-size:cover;
+	background-repeat:no-repeat;	
+}
+
+	
+ul {
+	list-style:none;
+}
+
+a {
+	text-decoration:none;
+	color:Red;
+}
+
+
+.nav-links ul li{
+display:inline;
+margin-right:20px;
+}
+
+.nav-links {
+	display:flex;
+	justify-content:space-between;
+	padding:10px 20px;
+	align-items:right;
+}
+.Images {
+	display:flex;
+	gap:20px;
+	height:200px;
+	width:200px;
+	margin:20px;
+	padding:5px;
+	justify-content:space-between;
+	
+}
+.img 1 {
+	
+}
+.img 2{
+	
+}
+.img 3 {
+	
+}	
+footer {
+	position:fixed; 
+	bottom:0;
+	text-align:center;
+    background-color: blue;
+	color:white;
+    padding:10px;
+    margin:5px;
+	width:100%	
+}
+.one {
+    border-radius:25px;
+	color:pink;
+	background-color:purple;
+	align-items:center;
+	padding:20px;
+	margin:10px;
+	
+}
+.Two {
+    border-radius:25px;
+	background-color:purple;
+	color:pink;
+	align-items:center;
+	padding:20px;
+	margin:10px;
+}
+
+	
+
+.one:hover {
+	background-color:aqua;
+}
